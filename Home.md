@@ -1,0 +1,1 @@
+As we need documentation on all things we do, and I don't like Confluence.... welcome to the Team Dumpster Fire policies wiki!
